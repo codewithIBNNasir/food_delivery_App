@@ -1,0 +1,31 @@
+<svg width="960" height="320" viewBox="0 0 960 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="320" rx="44" fill="#FFF8F4"/>
+  <g transform="translate(40 40)">
+    <rect x="0" y="0" width="240" height="240" rx="56" fill="url(#bg)"/>
+    <path d="M120 46C82.04 46 51 76.93 51 114.8C51 164.74 110.42 209.53 117.79 214.95C119.08 215.9 120.92 215.9 122.21 214.95C129.58 209.53 189 164.74 189 114.8C189 76.93 157.96 46 120 46Z" fill="white" fill-opacity="0.98"/>
+    <path d="M92 107C92 96.51 100.51 88 111 88H129C139.49 88 148 96.51 148 107V109H155C158.87 109 162 112.13 162 116V143C162 160.67 147.67 175 130 175H110C92.33 175 78 160.67 78 143V116C78 112.13 81.13 109 85 109H92V107Z" fill="#FF6B3D"/>
+    <path d="M102 109H138V107C138 102.03 133.97 98 129 98H111C106.03 98 102 102.03 102 107V109Z" fill="#FFD5C6"/>
+    <path d="M120 120C125.52 120 130 124.48 130 130C130 133.39 128.31 136.39 125.72 138.2V148C125.72 151.15 123.16 153.7 120 153.7C116.85 153.7 114.29 151.15 114.29 148V138.2C111.7 136.39 110 133.39 110 130C110 124.48 114.48 120 120 120Z" fill="white"/>
+    <circle cx="171" cy="69" r="26" fill="#FFD166"/>
+    <path d="M168.5 56L178 70.5L171.5 70.5L176 82L162.5 66.5L169.5 66.5L168.5 56Z" fill="#6D3B2A"/>
+  </g>
+  <g transform="translate(320 74)">
+    <text x="0" y="82" font-family="Inter, Arial, sans-serif" font-size="84" font-weight="800" fill="#1F1A17">Dine</text>
+    <text x="196" y="82" font-family="Inter, Arial, sans-serif" font-size="84" font-weight="800" fill="#FF6B3D">&amp;</text>
+    <text x="264" y="82" font-family="Inter, Arial, sans-serif" font-size="84" font-weight="800" fill="#1F1A17">Drop</text>
+    <text x="4" y="134" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="500" letter-spacing="1" fill="#6D625C">FAST FOOD DELIVERY WITH A WARM MODERN EDGE</text>
+    <g transform="translate(4 174)">
+      <rect x="0" y="0" width="172" height="44" rx="22" fill="#FFE1D6"/>
+      <text x="26" y="29" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#B55231">Food</text>
+      <circle cx="86" cy="22" r="4" fill="#FF6B3D"/>
+      <text x="102" y="29" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#B55231">Delivery</text>
+    </g>
+  </g>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="240" y2="240" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF1E9"/>
+      <stop offset="0.48" stop-color="#FFD9C7"/>
+      <stop offset="1" stop-color="#FFC1A6"/>
+    </linearGradient>
+  </defs>
+</svg>

@@ -1,0 +1,69 @@
+{
+  "project_info": {
+    "project_number": "1014280267376",
+    "firebase_url": "https://food-delivery-6b67c-default-rtdb.firebaseio.com",
+    "project_id": "food-delivery-6b67c",
+    "storage_bucket": "food-delivery-6b67c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1014280267376:android:267e90d2eaffd272f7f6b5",
+        "android_client_info": {
+          "package_name": "com.example.customer_food_delivery"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1014280267376-77bft88hg853esvr5go7q98l48494dhc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD31XDmqmssSWuuQd9FnnsOzOBxV5R7HDo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1014280267376-77bft88hg853esvr5go7q98l48494dhc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1014280267376:android:3863d9530efed237f7f6b5",
+        "android_client_info": {
+          "package_name": "com.example.dinedrop"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1014280267376-77bft88hg853esvr5go7q98l48494dhc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD31XDmqmssSWuuQd9FnnsOzOBxV5R7HDo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1014280267376-77bft88hg853esvr5go7q98l48494dhc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
