@@ -3,6 +3,7 @@
 import 'package:firebase_core/firebase_core.dart' show FirebaseOptions;
 import 'package:flutter/foundation.dart'
     show defaultTargetPlatform, kIsWeb, TargetPlatform;
+import 'package:flutter_dotenv/flutter_dotenv.dart' show dotenv;
 
 /// Default [FirebaseOptions] for use with your Firebase apps.
 ///
@@ -40,56 +41,56 @@ class DefaultFirebaseOptions {
     }
   }
 
-  static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyCg3i6MtIGgQlqCNcYOpfTNdQlnqb-8y9Y',
-    appId: '1:1014280267376:web:6fe4ad4acbc99589f7f6b5',
-    messagingSenderId: '1014280267376',
-    projectId: 'food-delivery-6b67c',
-    authDomain: 'food-delivery-6b67c.firebaseapp.com',
-    databaseURL: 'https://food-delivery-6b67c-default-rtdb.firebaseio.com',
-    storageBucket: 'food-delivery-6b67c.firebasestorage.app',
-    measurementId: 'G-LXMKQ947E4',
+  static FirebaseOptions get web => FirebaseOptions(
+    apiKey: dotenv.env['apiKey'] ?? '',
+    appId: dotenv.env['appId'] ?? '',
+    messagingSenderId: dotenv.env['messagingSenderId'] ?? '',
+    projectId: dotenv.env['projectId'] ?? '',
+    authDomain: dotenv.env['authDomain'] ?? '',
+    databaseURL: dotenv.env['databaseURL'] ?? '',
+    storageBucket:dotenv.env['storageBucket'] ?? '',
+    measurementId: dotenv.env['measurementId'] ?? '',
   );
 
-  static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyD31XDmqmssSWuuQd9FnnsOzOBxV5R7HDo',
-    appId: '1:1014280267376:android:3863d9530efed237f7f6b5',
-    messagingSenderId: '1014280267376',
-    projectId: 'food-delivery-6b67c',
-    databaseURL: 'https://food-delivery-6b67c-default-rtdb.firebaseio.com',
-    storageBucket: 'food-delivery-6b67c.firebasestorage.app',
+  static final FirebaseOptions android = FirebaseOptions(
+    apiKey: dotenv.env['apiKey'] ?? '',
+    appId: dotenv.env['appId'] ?? '',
+    messagingSenderId: dotenv.env['messagingSenderId'] ?? '',
+    projectId: dotenv.env['projectId'] ?? '',
+    databaseURL: dotenv.env['databaseURL'] ?? '',
+    storageBucket: dotenv.env['storageBucket'] ?? '',
   );
 
-  static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyA2YKI7hTUhWDLKyRV3_fvVUQbsDAzm-Vo',
-    appId: '1:1014280267376:ios:f8d08850528c79dff7f6b5',
-    messagingSenderId: '1014280267376',
-    projectId: 'food-delivery-6b67c',
-    databaseURL: 'https://food-delivery-6b67c-default-rtdb.firebaseio.com',
-    storageBucket: 'food-delivery-6b67c.firebasestorage.app',
-    iosClientId: '1014280267376-8v61oet1as7jnhsfgml4fhjng7lg553k.apps.googleusercontent.com',
-    iosBundleId: 'com.example.dinedrop',
+  static  FirebaseOptions ios = FirebaseOptions(
+    apiKey: dotenv.env['apiKey'] ?? '',
+    appId: dotenv.env['appId'] ?? '',
+    messagingSenderId: dotenv.env['messagingSenderId'] ?? '',
+    projectId: dotenv.env['projectId'] ?? '',
+    databaseURL: dotenv.env['databaseURL'] ?? '',
+    storageBucket: dotenv.env['storageBucket'] ?? '',
+    iosClientId: dotenv.env['iosClientId'] ?? '',
+    iosBundleId: dotenv.env['iosBundleId'] ?? '',
   );
 
-  static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyA2YKI7hTUhWDLKyRV3_fvVUQbsDAzm-Vo',
-    appId: '1:1014280267376:ios:f8d08850528c79dff7f6b5',
-    messagingSenderId: '1014280267376',
-    projectId: 'food-delivery-6b67c',
-    databaseURL: 'https://food-delivery-6b67c-default-rtdb.firebaseio.com',
-    storageBucket: 'food-delivery-6b67c.firebasestorage.app',
-    iosClientId: '1014280267376-8v61oet1as7jnhsfgml4fhjng7lg553k.apps.googleusercontent.com',
-    iosBundleId: 'com.example.dinedrop',
+  static  FirebaseOptions macos = FirebaseOptions(
+    apiKey: dotenv.env['apiKey'] ?? '',
+    appId: dotenv.env['appId'] ?? '',
+    messagingSenderId: dotenv.env['messagingSenderId'] ?? '',
+    projectId: dotenv.env['projectId'] ?? '',
+    databaseURL: dotenv.env['databaseURL'] ?? '',
+    storageBucket: dotenv.env['storageBucket'] ?? '',
+    iosClientId: dotenv.env['iosClientId'] ?? '',
+    iosBundleId: dotenv.env['iosBundleId'] ?? '',
   );
 
-  static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyCg3i6MtIGgQlqCNcYOpfTNdQlnqb-8y9Y',
-    appId: '1:1014280267376:web:d3b3e503b55ce8eff7f6b5',
-    messagingSenderId: '1014280267376',
-    projectId: 'food-delivery-6b67c',
-    authDomain: 'food-delivery-6b67c.firebaseapp.com',
-    databaseURL: 'https://food-delivery-6b67c-default-rtdb.firebaseio.com',
-    storageBucket: 'food-delivery-6b67c.firebasestorage.app',
-    measurementId: 'G-Y7NPC07CNK',
+  static  FirebaseOptions windows = FirebaseOptions(
+    apiKey: dotenv.env['apiKey'] ?? '',
+    appId: dotenv.env['appId'] ?? '',
+    messagingSenderId: dotenv.env['messagingSenderId'] ?? '',
+    projectId: dotenv.env['projectId'] ?? '',
+    authDomain: dotenv.env['authDomain'] ?? '',
+    databaseURL: dotenv.env['databaseURL'] ?? '',
+    storageBucket: dotenv.env['storageBucket'] ?? '',
+    measurementId: dotenv.env['measurementId'] ?? '',
   );
 }
